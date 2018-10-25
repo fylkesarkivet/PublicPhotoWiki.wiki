@@ -56,6 +56,7 @@ In order to parse the [RDF Turtle format](https://www.w3.org/TR/turtle/), we rec
 
 This data set is published trough these profiles:
 
+* [This publicly available GitHub wiki document](https://github.com/fylkesarkivet/PublicPhotoWiki/wiki/Raw-data)
 * [Åpne offentlige data i Norge (data.norge.no)](https://data.norge.no/data/sogn-og-fjordane-fylkeskommune/metadata-om-foto-fr%C3%A5-fylkesarkivet-i-sogn-og-fjordane)
 * [Felles datakatalog (fellesdatakatalog.brreg.no)](https://fellesdatakatalog.brreg.no/datasets/8337cb79-5817-4d7d-8df1-e81a972d7031)
 
@@ -65,5 +66,5 @@ This data set is presented as content through these services:
 
 * [Webarkivet for foto](https://foto.fylkesarkivet.no/)
 * [Skulen min](http://www.skulenmin.no/)
-* TODO: Reestablish data stream to [Norvegiana by Art Council Norway (data.norvegiana.no)](http://data.norvegiana.no/)
-* TODO: Reestablish data stream to [Europeana Collections (europeana.eu/portal/en)](https://www.europeana.eu/portal/en)
+* TODO: Reestablish data stream to [Norvegiana by Kulturrådet / Art Council Norway (data.norvegiana.no)](http://data.norvegiana.no/)
+* TODO: Reestablish data stream to [Europeana Collections (europeana.eu)](https://www.europeana.eu/portal/en)
