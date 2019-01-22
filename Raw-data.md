@@ -66,5 +66,4 @@ This data set is presented as content through these services:
 
 * [Webarkivet for foto](https://foto.fylkesarkivet.no/)
 * [Skulen min](http://www.skulenmin.no/)
-* TODO: Reestablish data stream to [Norvegiana by Kulturrådet / Art Council Norway (data.norvegiana.no)](http://data.norvegiana.no/)
 * TODO: Reestablish data stream to [Europeana Collections (europeana.eu)](https://www.europeana.eu/portal/en)
