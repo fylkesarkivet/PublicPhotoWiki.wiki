@@ -1,6 +1,6 @@
 # Raw data
 
-Photo metadata from our [web archive](https://foto.fylkesarkivet.no/) is publically available as [raw data](https://en.wikipedia.org/wiki/Raw_data). It is available as open [linked data](https://en.wikipedia.org/wiki/Linked_data) in the format of [RDF Turtle](https://www.w3.org/TR/turtle/).
+Photo metadata from our [web archive](https://foto.fylkesarkivet.no/) is publicly available as [raw data](https://en.wikipedia.org/wiki/Raw_data). It is available as open [linked data](https://en.wikipedia.org/wiki/Linked_data) in the format of [RDF Turtle](https://www.w3.org/TR/turtle/).
 
 ## Permanent identifier
 
